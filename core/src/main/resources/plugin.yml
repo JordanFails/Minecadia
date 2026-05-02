@@ -1,0 +1,6 @@
+name: MinecadiaCore
+version: 1.0.0
+main: me.jordanfails.minecadiacore.MinecadiaCore
+author: Minecadia
+description: Core plugin for Minecadia server
+website: minecadia.com
